@@ -1,5 +1,3 @@
-#summary This is a brief outline of how to add a console command under either g_cmds.c or g_svcmds.c.
-
 = Introduction =
 
 Per revision "R24" console command handling has been significantly changed.  ClientCommand (g_cmds.c) and ConsoleCommand (g_svcmds.c) now employ a loop structure by which to check the command the user/player enters against a table.  If it successfully finds a match, the loop breaks and a validation check is made, based on the parameters specified in the table.  If this validation check is successful, either ClientCommand or ConsoleCommand, then calls the associated command handler specified inside the corresponding table.  

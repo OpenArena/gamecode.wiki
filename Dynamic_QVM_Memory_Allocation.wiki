@@ -1,5 +1,3 @@
-#summary This page describes how OAX allocates memory inside of the "game logic" modules.
-
 = Summary (Problem) =
 
 In the original Quake 3/ioQuake3 source code, dynamic memory allocation is not possible within the "game logic" modules when they are built as "Quake Virtual Machines" (QVM) or .qvm files.  Without going into details of how, the ISO standard functions "malloc" and "free" are not supported in the QVM build process.  The original programmers did include  solutions to allocate memory (such as G_Alloc from g_mem.c in the "qagame" module), but not ones to free it.

@@ -1,6 +1,3 @@
-#summary How to write to log files and description of how game events are logged.
-#labels Phase-Implementation,Phase-Design
-
 = Introduction =
 
 In order to allow tools to read and understand the log files it is important to be consistent in the way we write game events to the log file. Generally a line in the log file consist of a time stamp (auto added), the event type (like CTF or Item), a colon, a fixed number of integers explaining the event/sub event/client numbers and such. At last another colon followed by a human readable message. 

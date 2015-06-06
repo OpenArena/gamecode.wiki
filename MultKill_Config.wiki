@@ -1,5 +1,3 @@
-#summary How to configure Multi-kills in OpenArena.
-
 = Introduction =
 
 Multi-kills are designed to replace the stock "Excellent" award.   When a player acheives a multikill a sound/message will be broadcast globally to all other players about the event.  A sprite will be drawn above his/her head for others to see, but the icon that would normally flash on the screen of the player being awarded "Excellent" will be absent.      

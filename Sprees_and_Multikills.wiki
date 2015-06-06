@@ -1,5 +1,3 @@
-#summary Documentation on how to enable and configure Killing/Death sprees, and Multi-kills. Note: Working document, check back often!
-
 = Overview =
 
 Killing Sprees, Death Sprees, and Multi-kills are new features introduced in revision [http://code.google.com/p/oax/source/detail?r=49 Revision 49]. These features add a level of customization which significantly enhances the multiplayer experience of OpenArena.  See each page below for more information on how to enable, customize, and work with these new features.

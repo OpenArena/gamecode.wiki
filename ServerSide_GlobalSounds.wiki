@@ -1,5 +1,3 @@
-#summary Describes the function G_GlobalSound and it's usage.
-
 = Summary =
 
 The function G_GlobalSound was added in revision r33.  This function allows for the server to tell all connected clients to play a sound.  

@@ -1,5 +1,3 @@
-#summary A summary of the g_fileops.c code file and what the functions inside it do. *Note:* This is a working document and will be updated as the file changes.
-
 = Introduction =
 
 The code file g_fileops.c contains within it several functions useful for reading/writing integers and strings to and from an external file.  The write functions "write" to the external file in plain text. The read functions require that the external file is in plain human readable text. 

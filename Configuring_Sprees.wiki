@@ -1,5 +1,3 @@
-#summary How to configure Killing / Death Sprees for OpenArena.
-
 = Overview =
 
 First, if you are reading this page without having first read how to enable Killing Sprees and Death Sprees, click on the Previous Page link below. 

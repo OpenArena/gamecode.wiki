@@ -1,6 +1,3 @@
-#summary The challenge system in OpenArena
-#labels Phase-Design,Phase-Implementation
-
 = Introduction =
 
 To make the game more rewarding to players who face go online a challenge system has been introduced. The word challenge is because the system in time should be extended with goals like 'Get 100 excelent awards for bronze medal' etc. Currently the system is called 'Statistics' because no such challenges exist.
