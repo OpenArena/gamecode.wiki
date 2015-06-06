@@ -4,7 +4,7 @@ In order to allow tools to read and understand the log files it is important to 
 
 = Here are the events implemented so far: =
 
-<code>
+<nowiki>
 award syntax: Award: #1 #2: S1 gained the S2 award
 #1 and S1 are the client number and nick
 #2 and S2 are the award types, corresponding to the following table:
@@ -161,4 +161,4 @@ DOM syntax: DOM: #1 #2 #3 #4: S1 took control of point S2
  0 | Point taken
  1 | Team scores 
  
-</code>
+</nowiki>
