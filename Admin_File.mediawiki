@@ -1,6 +1,6 @@
 = Sample OpenArena "admin.dat" File =
 
-{{{
+<pre>
 [level]
 level   = 0
 name    = ^4Unknown Player
@@ -36,6 +36,6 @@ name    = SharpestTool
 guid    = 
 level   = 5
 flags   = 
-}}}
+</pre>
 
 This is a sample "admin.dat" file used for reference/sample purposes.   Please see the documentation on how to properly create the "admin.dat" file since this may/may not be up to date. 
