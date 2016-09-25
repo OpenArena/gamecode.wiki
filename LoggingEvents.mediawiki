@@ -160,5 +160,15 @@ DOM syntax: DOM: #1 #2 #3 #4: S1 took control of point S2
 ----------------------
  0 | Point taken
  1 | Team scores 
+
+Possession syntax: POS: #1 #2: S1 scored a point / S1 fragged the carrier / S1 took the flag
+#1 and S1 are the client number and nick
+#2 is the event number, following the table below.
+
+#2 | Event description
+----------------------
+ 1 | scored a point
+ 2 | fragged the carrier
+ 3 | took the flag
  
 </pre>
