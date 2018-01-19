@@ -8,7 +8,7 @@ http://openarena.wikia.com/wiki/OAX - infos about _OpenArena eXpanded_ (gamecode
 http://www.openarena.ws - Official OpenArena Site
 http://www.openarena.ws/board - Official OpenArena Forums
 
-NOTE<br />
+NOTE:<br />
 This wiki han been imported from the old Coogle Code wiki:<br />
 https://code.google.com/archive/p/oax/wikis<br />
 The markup isn't the same, so some pages look worse here. It would be nice if someone may fix the markup to make these pages look as intended.
