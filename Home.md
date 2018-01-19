@@ -4,8 +4,8 @@ _Use the menu on the right_ to access infos about the "[[!admin system|Admin]]" 
 
 See also:<br />
 http://openarena.wikia.com/ - Wiki about OpenArena<br />
-http://openarena.wikia.com/wiki/OAX - infos about _OpenArena eXpanded_ (gamecode development) on that wiki
-http://www.openarena.ws - Official OpenArena Site
+http://openarena.wikia.com/wiki/OAX - Infos about _OpenArena eXpanded_ (gamecode development) on that wiki<br />
+http://www.openarena.ws - Official OpenArena Site<br />
 http://www.openarena.ws/board - Official OpenArena Forums
 
 NOTE:<br />
